@@ -1,8 +1,9 @@
-/* Diretoria do Grupo Telemed. Fotos em public/images/diretoria. `pos` ajusta o enquadramento do retrato (object-position). */
+/* Diretoria do Grupo Telemed. Fotos em public/images/diretoria. `tag` é o vínculo societário, exibido sobre a foto. `pos` ajusta o enquadramento do retrato (object-position). */
 export const LEADERSHIP = [
   {
     name: 'Gender Moreira',
-    role: 'Diretor-Presidente Fundador',
+    role: 'Diretor-Presidente',
+    tag: 'Fundador',
     photo: '/images/diretoria/gender-moreira.jpg',
     pos: '50% 20%',
     quote: 'Por que construímos um ecossistema para escalar a saúde digital com outras empresas.',
@@ -11,6 +12,7 @@ export const LEADERSHIP = [
   {
     name: 'Airton Moraes',
     role: 'Diretor e Vice-Presidente Comercial',
+    tag: 'Sócio Cofundador',
     photo: '/images/diretoria/airton-moraes.jpg',
     pos: '50% 18%',
     quote: 'Tecnologia de ponta só transforma a saúde quando conquista a confiança de quem cuida.',
@@ -19,6 +21,7 @@ export const LEADERSHIP = [
   {
     name: 'Valter Ricardo Nogueira Machado',
     role: 'Vice-Presidente de Operações',
+    tag: 'Sócio Cofundador',
     photo: '/images/diretoria/valter-machado.jpg',
     pos: '50% 22%',
     quote: 'Rigor jurídico, governança e excelência sustentam a escalada da saúde digital.',
@@ -27,6 +30,7 @@ export const LEADERSHIP = [
   {
     name: 'Mila Genari',
     role: 'Diretora de Estratégias & Expansão',
+    tag: 'Sócia',
     photo: '/images/diretoria/mila-genari.jpg',
     pos: '50% 15%',
     quote: 'Inovar no cuidado exige visão de futuro, mas escalar exige experiência na estrada.',
@@ -35,6 +39,7 @@ export const LEADERSHIP = [
   {
     name: 'Tiago Moreira',
     role: 'Diretor e Vice-Presidente de Tecnologia & Inovação',
+    tag: 'Sócio Cofundador',
     photo: '/images/diretoria/tiago-moreira.jpg',
     pos: '50% 20%',
     quote: 'Na saúde digital, a melhor tecnologia é aquela que conecta pessoas, processos e cuidado.',
@@ -42,7 +47,8 @@ export const LEADERSHIP = [
   },
   {
     name: 'Ricardo Halaouani',
-    role: 'Sócio e Gerente de Expansão',
+    role: 'Gerente de Expansão',
+    tag: 'Sócio',
     photo: '/images/diretoria/ricardo-halaouani.jpg',
     pos: '50% 22%',
     quote: 'Expandir um ecossistema de saúde exige dominar a gestão de ponta a ponta.',

@@ -29,7 +29,8 @@ export function Leadership() {
           {LEADERSHIP.map((p) => (
             <Item as="li" key={p.name} className="dir" data-spot>
               <figure className="dir__ph">
-                <img src={p.photo} alt={`${p.name}, ${p.role}`} loading="lazy" decoding="async" style={{ objectPosition: p.pos }} />              </figure>
+                <img src={p.photo} alt={`${p.name}, ${p.role}`} loading="lazy" decoding="async" style={{ objectPosition: p.pos }} />
+                {p.tag && <span className="dir__tag">{p.tag}</span>}              </figure>
               <div className="dir__body">
                 <p className="dir__role">{p.role}</p>
                 <h3 className="h-3">{p.name}</h3>

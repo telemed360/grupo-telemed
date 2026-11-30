@@ -16,9 +16,9 @@ const RAW_POSTS = [
     cover: { variant: 'orbit', tones: ['abismo', 'profundo', 'oceano', 'agua'], rotate: 0 },
     body: [
       { t: 'p', c: 'No universo das healthtechs, fala-se muito sobre plataformas, algoritmos e escala. Porém, a tecnologia só transforma a saúde de verdade quando conquista a confiança de quem cuida na ponta e garante que o paciente conclua o seu tratamento.' },
-      { t: 'p', c: 'É exatamente nesse ponto de encontro entre inovação e credibilidade assistencial que atua Airton Moraes, Diretor Comercial e Vice-Presidente Comercial do Grupo Telemed Hub Saúde.' },
+      { t: 'p', c: 'É exatamente nesse ponto de encontro entre inovação e credibilidade assistencial que atua Airton Moraes, Diretor Comercial, Vice-Presidente Comercial e Sócio Cofundador do Grupo Telemed Hub Saúde.' },
       { t: 'h2', c: 'Três décadas de vivência na saúde brasileira' },
-      { t: 'img', src: '/images/diretoria/airton-moraes.jpg', alt: 'Airton Moraes, Diretor e Vice-Presidente Comercial do Grupo Telemed Hub Saúde', pos: '50% 6%', caption: 'Airton Moraes, Diretor e Vice-Presidente Comercial' },
+      { t: 'img', src: '/images/diretoria/airton-moraes.jpg', alt: 'Airton Moraes, Diretor, Vice-Presidente Comercial e Sócio Cofundador do Grupo Telemed Hub Saúde', pos: '50% 6%', caption: 'Airton Moraes, Diretor, Vice-Presidente Comercial e Sócio Cofundador' },
       { t: 'p', c: 'Com mais de 35 anos de trajetória na área comercial — sendo 32 deles dedicados à indústria farmacêutica —, Airton construiu uma carreira pautada pelo planejamento de mercado, pela formação de equipes e pelo diálogo ético com médicos e instituições no Sudeste brasileiro.' },
       { t: 'p', c: 'Essa bagagem traz para a saúde digital uma leitura madura sobre como o setor realmente funciona. Em vez de tratar a consulta online como um evento isolado, sua visão conecta a tecnologia à realidade clínica e regulatória do país.' },
       { t: 'h2', c: 'Os três pilares da liderança comercial' },

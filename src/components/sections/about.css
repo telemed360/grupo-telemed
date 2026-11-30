@@ -42,6 +42,19 @@
   background: linear-gradient(180deg, transparent 58%, rgba(1, 28, 38, 0.55));
   pointer-events: none;
 }
+.dir__tag {
+  position: absolute;
+  left: clamp(16px, 1.6vw, 22px);
+  bottom: clamp(16px, 1.6vw, 22px);
+  z-index: 1;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--agua);
+  color: var(--abismo);
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.2;
+}
 .dir__body {
   display: flex;
   flex-direction: column;
@@ -52,10 +65,14 @@
 .dir__role {
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--c-accent);
   line-height: 1.5;
+  /* Reserva duas linhas para alinhar os nomes entre os cards */
+  display: flex;
+  align-items: flex-end;
+  min-height: 3em;
 }
 .dir__quote {
   margin: 8px 0 4px;
@@ -81,6 +98,9 @@
 @media (max-width: 620px) {
   .dirs {
     grid-template-columns: 1fr;
+  }
+  .dir__role {
+    min-height: 0;
   }
 }
 
