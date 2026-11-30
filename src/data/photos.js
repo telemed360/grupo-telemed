@@ -5,6 +5,12 @@ const px = (slug, name, id) => ({ name, url: `https://www.pexels.com/photo/${slu
 
 export const PHOTOS = {
   /* Imagens geradas para o artigo (sem crédito de terceiros). As imagens internas ficam no body do post. */
+  'valter-ricardo-machado-governanca-rigor-saude-digital': {
+    cover: {
+      src: '/images/blog/valter-cover.jpg',
+      alt: 'Gestora de RH, advogado e médica analisando um contrato em uma sala de reunião',
+    },
+  },
   'airton-moraes-experiencia-farma-confianca-saude-digital': {
     cover: {
       src: '/images/blog/airton-cover.jpg',

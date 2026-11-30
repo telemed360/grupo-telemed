@@ -7,6 +7,43 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'valter-ricardo-machado-governanca-rigor-saude-digital',
+    title: 'Valter Ricardo Machado: governança e rigor na saúde digital',
+    excerpt:
+      'Saiba como Valter Ricardo Machado, VP de Operações do Grupo Telemed Hub Saúde, une 33 anos de gestão pública, Direito e governança à telemedicina.',
+    category: 'Institucional',
+    date: '2026-11-30',
+    cover: { variant: 'trio', tones: ['abismo', 'profundo', 'petroleo', 'ceu'], rotate: 30 },
+    body: [
+      { t: 'p', c: 'Quando uma empresa, operadora ou corretora busca um parceiro de saúde digital, duas perguntas surgem logo na primeira reunião: a operação é juridicamente segura? E o cuidado realmente chega às pessoas sem burocracia?' },
+      { t: 'p', c: 'Na saúde, crescer com velocidade sem estrutura regulatória cria passivos para o contratante e insegurança para o paciente. Responder a esse desafio com solidez institucional é a missão de Valter Ricardo Nogueira Machado, Vice-Presidente de Operações e Sócio Cofundador do Grupo Telemed Hub Saúde.' },
+      { t: 'h2', c: 'Três décadas de gestão pública e rigor jurídico' },
+      { t: 'img', src: '/images/diretoria/valter-machado.jpg', alt: 'Valter Ricardo Nogueira Machado, Vice-Presidente de Operações e Sócio Cofundador do Grupo Telemed Hub Saúde', pos: '50% 24%', caption: 'Valter Ricardo Nogueira Machado, Vice-Presidente de Operações e Sócio Cofundador' },
+      { t: 'p', c: 'Com 33 anos de trajetória em gestão pública de alto nível na Polícia Federal, formação em Direito e MBA em Gestão Empresarial pela FGV, Valter Ricardo traz para o ambiente das healthtechs uma cultura inegociável de planejamento, governança e integridade contratual.' },
+      { t: 'p', c: 'Sua experiência em operações complexas traduz-se em processos auditáveis e claros. Em vez de improvisos comuns a mercados em rápida expansão, sua gestão assegura que cada etapa do atendimento digital funcione dentro das normas técnicas e legais do país.' },
+      { t: 'h2', c: 'Os três pilares da liderança operacional' },
+      { t: 'p', c: 'À frente da estruturação operacional do Grupo Telemed Hub Saúde, a atuação de Valter Ricardo sustenta o crescimento da companhia em três eixos complementares:' },
+      { t: 'ul', items: [
+        'Governança, contratos e conformidade (NR-1): estruturação jurídica e normativa que apoia empresas na adequação às diretrizes de saúde e bem-estar corporativo, conectando segurança contratual à fluidez da jornada do paciente na plataforma.',
+        'Operação integrada (Telemedicina 24h + PBM): articulação que combina consultas médicas online 24 horas — sem filas ou deslocamentos — ao Programa de Benefícios em Medicamentos (PBM), facilitando o acesso a medicamentos em farmácias credenciadas no país.',
+        'Diálogo estratégico com RHs e corretores: relacionamento próximo com gestores de pessoas e corretores de benefícios que buscam parceiros previsíveis e transparentes, contribuindo para otimizar custos assistenciais e elevar o bem-estar das equipes.',
+      ] },
+      { t: 'quote', c: 'A transformação digital pede agilidade, mas exige rigor jurídico e governança para que o cuidado chegue com segurança à ponta.' },
+      { t: 'h2', c: 'Conformidade regulatória como base da confiança' },
+      { t: 'img', src: '/images/blog/valter-privacidade.jpg', alt: 'Colaborador em teleconsulta em uma sala reservada da empresa' },
+      { t: 'p', c: 'No ambiente corporativo, a adesão real a um benefício de saúde depende diretamente da confiança do trabalhador. Colaboradores só buscam orientação médica ou acolhimento emocional quando têm certeza de que sua privacidade está protegida.' },
+      { t: 'p', c: 'Sob uma visão rigorosa de governança, o cumprimento estrito das resoluções do Conselho Federal de Medicina (CFM), das diretrizes da ANVISA e da Lei Geral de Proteção de Dados (LGPD) deixa de ser mera obrigação burocrática e torna-se garantia de dignidade humana.' },
+      { t: 'p', c: 'Na prática, isso significa preservar o sigilo absoluto do prontuário clínico e entregar aos gestores apenas indicadores agregados e anonimizados. Assim, a empresa acompanha a efetividade do cuidado e atende às exigências da NR-1 sem invadir a intimidade de ninguém.' },
+      { t: 'h2', c: 'Eficiência operacional que chega às famílias' },
+      { t: 'img', src: '/images/blog/valter-familia.jpg', alt: 'Pai e filha em casa durante uma teleconsulta pelo celular, com o medicamento sobre a mesa' },
+      { t: 'p', c: 'De nada adianta ter contratos bem redigidos se a experiência na ponta falhar no momento em que alguém precisa de ajuda. Por isso, a gestão operacional liderada por Valter Ricardo acompanha a jornada completa do usuário em diferentes regiões do Brasil.' },
+      { t: 'p', c: 'Quando a orientação médica rápida se conecta ao acesso facilitado a medicamentos prescritos em redes credenciadas, reduz-se o risco de abandono do tratamento. Esse cuidado contínuo evita agravamentos clínicos, diminui o absenteísmo nas empresas e alivia a pressão sobre prontos-socorros locais.' },
+      { t: 'h2', c: 'Solidez institucional para parcerias duradouras' },
+      { t: 'p', c: 'Corretores de benefícios, operadoras e diretores de RH enfrentam o desafio constante de equilibrar orçamento e qualidade assistencial. Contar com uma operação respaldada por mais de três décadas de disciplina institucional oferece previsibilidade em toda a cadeia.' },
+      { t: 'p', c: 'Unir a agilidade da telemedicina ao rigor jurídico e administrativo permite ao Grupo Telemed Hub Saúde honrar cada compromisso assumido — fortalecendo parcerias comerciais e levando saúde acessível e humana a milhares de famílias brasileiras.' },
+    ],
+  },
+  {
     slug: 'airton-moraes-experiencia-farma-confianca-saude-digital',
     title: 'Airton Moraes: experiência farma e confiança na saúde digital',
     excerpt:
