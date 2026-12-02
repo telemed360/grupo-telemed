@@ -7,6 +7,29 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'alem-da-tecnologia-bastidores-construir-em-rede',
+    title: 'Além da tecnologia: os bastidores de quem constrói em rede',
+    excerpt:
+      'Veja os bastidores da participação de Mila Genari em mentoria no Instituto Caldeira e como a troca em rede fortalece o Grupo Telemed Hub Saúde.',
+    category: 'Institucional',
+    date: '2026-12-02',
+    cover: { variant: 'trio', tones: ['profundo', 'petroleo', 'oceano', 'agua'], rotate: 15 },
+    body: [
+      { t: 'p', c: 'Inovação na saúde ganha força quando sai do isolamento e dialoga com quem está construindo o futuro em diferentes setores.' },
+      { t: 'p', c: 'Depois de compartilharmos pilares técnicos sobre governança de dados e inteligência artificial, vale abrir a porta dos bastidores da nossa participação na mentoria coletiva sobre Governança de Dados e IA e onde essa troca aconteceu: o Instituto Caldeira, em Porto Alegre.' },
+      { t: 'h2', c: 'Convivência diária com quem pensa o futuro' },
+      { t: 'p', c: 'Manter uma base de operação dentro desse complexo histórico restaurado no bairro Navegantes vai muito além de ocupar uma estação de trabalho. É conviver diariamente com grandes empresas, startups e universidades em um dos principais hubs de inovação aberta do Brasil.' },
+      { t: 'h2', c: 'Troca qualificada na mentoria coletiva' },
+      { t: 'img', src: '/images/blog/rede-ale-fu.jpg', alt: 'Ale Fu, Diretora de Arquitetura da Salesforce, falando ao microfone durante a mentoria', pos: '50% 32%', caption: 'Ale Fu, Diretora de Arquitetura da Salesforce' },
+      { t: 'p', c: 'Foi nesse ambiente de colaboração que nossa sócia e Diretora de Estratégias & Expansão, Mila Genari, representou a diretoria do Grupo Telemed Hub Saúde no encontro conduzido por Ale Fu, Diretora de Arquitetura da Salesforce.' },
+      { t: 'img', src: '/images/blog/rede-mila.jpg', alt: 'Mila Genari falando ao microfone durante a mentoria', pos: '50% 30%', caption: 'Mila Genari, sócia e Diretora de Estratégias & Expansão' },
+      { t: 'quote', c: 'Conviver com líderes de setores tão distintos compartilhando desafios sem vaidade nos renova. Quando levamos essa cultura de escuta para o dia a dia operacional, expandimos com mais sensibilidade para as necessidades reais de cada parceiro e região. Afinal, a melhor tecnologia nasce de boas perguntas e de parcerias construídas com confiança.' },
+      { t: 'p', c: 'A reflexão é de Mila Genari, ao comentar o encontro.' },
+      { t: 'h2', c: 'Rigor na governança e proximidade humana' },
+      { t: 'p', c: 'Seguimos unindo o rigor da governança ao calor das relações humanas — em Porto Alegre e em todo o Brasil.' },
+    ],
+  },
+  {
     slug: 'mila-genari-maturidade-escala-expansao-saude-digital',
     title: 'Mila Genari: maturidade e escala na expansão da saúde digital',
     excerpt:

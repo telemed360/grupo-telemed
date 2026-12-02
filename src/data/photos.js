@@ -5,6 +5,12 @@ const px = (slug, name, id) => ({ name, url: `https://www.pexels.com/photo/${slu
 
 export const PHOTOS = {
   /* Imagens geradas para o artigo (sem crédito de terceiros). As imagens internas ficam no body do post. */
+  'alem-da-tecnologia-bastidores-construir-em-rede': {
+    cover: {
+      src: '/images/blog/rede-cover.jpg',
+      alt: 'Profissionais reunidos em uma mentoria coletiva em um espaço de inovação com paredes de tijolo',
+    },
+  },
   'mila-genari-maturidade-escala-expansao-saude-digital': {
     cover: {
       src: '/images/blog/mila-cover.jpg',
