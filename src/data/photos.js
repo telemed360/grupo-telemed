@@ -5,6 +5,12 @@ const px = (slug, name, id) => ({ name, url: `https://www.pexels.com/photo/${slu
 
 export const PHOTOS = {
   /* Imagens geradas para o artigo (sem crédito de terceiros). As imagens internas ficam no body do post. */
+  'mila-genari-maturidade-escala-expansao-saude-digital': {
+    cover: {
+      src: '/images/blog/mila-cover.jpg',
+      alt: 'Executiva conduzindo uma reunião de planejamento estratégico com parceiros',
+    },
+  },
   'valter-ricardo-machado-governanca-rigor-saude-digital': {
     cover: {
       src: '/images/blog/valter-cover.jpg',

@@ -7,6 +7,42 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'mila-genari-maturidade-escala-expansao-saude-digital',
+    title: 'Mila Genari: maturidade e escala na expansão da saúde digital',
+    excerpt:
+      'Conheça a atuação de Mila Genari, Diretora de Estratégias & Expansão do Grupo Telemed Hub Saúde, que une 15 anos de setor ao crescimento sustentável.',
+    category: 'Institucional',
+    date: '2026-12-02',
+    cover: { variant: 'spiral', tones: ['abismo', 'profundo', 'oceano', 'ceu'], rotate: 0 },
+    body: [
+      { t: 'p', c: 'No setor de saúde digital, contar com boa tecnologia é apenas o ponto de partida. O verdadeiro diferencial entre as healthtechs está na capacidade de transformar inovação em operações sólidas, previsíveis e adaptadas à realidade de cada parceiro.' },
+      { t: 'p', c: 'É essa combinação entre visão estratégica e experiência prática que Mila Genari, Diretora de Estratégias & Expansão e Sócia, traz para a liderança do Grupo Telemed Hub Saúde.' },
+      { t: 'h2', c: 'Quinze anos de vivência nos bastidores da saúde' },
+      { t: 'img', src: '/images/diretoria/mila-genari.jpg', alt: 'Mila Genari, Diretora de Estratégias & Expansão e Sócia do Grupo Telemed Hub Saúde', pos: '50% 0%', caption: 'Mila Genari, Diretora de Estratégias & Expansão e Sócia' },
+      { t: 'p', c: 'Com 15 anos de experiência no segmento de saúde e telemedicina, Mila Genari atua à frente das frentes de crescimento, novos negócios e expansão de mercado da companhia. Sua trajetória destaca-se pela habilidade de conectar planejamento estratégico à rotina operacional.' },
+      { t: 'p', c: 'Em um segmento que não admite improvisos, dominar os bastidores assistenciais e comerciais faz toda a diferença. Essa bagagem permite estruturar projetos que crescem com consistência sem comprometer a qualidade clínica nem a segurança institucional.' },
+      { t: 'h2', c: 'Os três pilares da estratégia de expansão' },
+      { t: 'p', c: 'A atuação de Mila Genari sustenta a consolidação nacional do Grupo Telemed Hub Saúde a partir de três eixos interdependentes:' },
+      { t: 'ul', items: [
+        'Estruturação e escalabilidade: operações desenhadas para crescer com eficiência, governança e previsibilidade nas diferentes regiões do Brasil, respeitando as particularidades locais de cada mercado.',
+        'Desenvolvimento de ecossistemas e parcerias: articulação de alianças estratégicas que ampliam o alcance da marca e criam novas frentes de receita e valor compartilhado para operadoras, clínicas e empresas.',
+        'Execução orientada ao mercado: tradução detalhada das demandas reais do setor em modelos de negócio rentáveis, sustentáveis e alinhados às normas do CFM, da ANVISA e da LGPD.',
+      ] },
+      { t: 'quote', c: 'Inovar no cuidado exige visão de futuro, mas escalar com segurança exige maturidade setorial e execução precisa na estrada.' },
+      { t: 'h2', c: 'Modelos personalizados e respeito às realidades regionais' },
+      { t: 'img', src: '/images/blog/mila-regional.jpg', alt: 'Recepcionista de uma clínica do interior ajudando uma senhora a iniciar uma teleconsulta no tablet' },
+      { t: 'p', c: 'Expandir uma operação de saúde em um país continental como o Brasil exige escuta ativa e flexibilidade estrutural. Cada região possui dinâmicas próprias de acesso médico, infraestrutura hospitalar e perfil demográfico.' },
+      { t: 'p', c: 'Sob a liderança de Mila, o desenho de soluções personalizadas — como o ecossistema White Label (marca própria) e os programas corporativos — permite que parceiros locais implantem a telemedicina preservando sua identidade e o vínculo de confiança com suas comunidades.' },
+      { t: 'h2', c: 'Crescimento sustentável que fortalece o cuidado' },
+      { t: 'img', src: '/images/blog/mila-protocolo.jpg', alt: 'Médica e enfermeiro revisando um protocolo de atendimento no tablet' },
+      { t: 'p', c: 'Quando uma operação de telessaúde é bem estruturada desde a concepção, os benefícios alcançam toda a cadeia. Parceiros comerciais ganham previsibilidade financeira, equipes médicas atuam com protocolos claros e pacientes recebem orientação rápida e humanizada.' },
+      { t: 'p', c: 'Esse alinhamento entre viabilidade econômica e propósito assistencial reduz gargalos no atendimento primário, estimula a prevenção e contribui para aliviar a sobrecarga de serviços locais de saúde em diversas localidades.' },
+      { t: 'h2', c: 'Construindo o futuro da saúde integrada' },
+      { t: 'p', c: 'Liderar a expansão de uma healthtech exige equilibrar velocidade de mercado com responsabilidade ética. Ao unir conhecimento profundo da telemedicina à disciplina de execução, Mila Genari ajuda a consolidar o Grupo Telemed Hub Saúde como um parceiro confiável de longo prazo.' },
+      { t: 'p', c: 'Acompanhe os conteúdos do Grupo Telemed Hub Saúde para saber como estruturamos soluções digitais que unem maturidade de gestão, inovação contínua e cuidado humano em todo o país.' },
+    ],
+  },
+  {
     slug: 'valter-ricardo-machado-governanca-rigor-saude-digital',
     title: 'Valter Ricardo Machado: governança e rigor na saúde digital',
     excerpt:
