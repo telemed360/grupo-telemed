@@ -5,6 +5,18 @@ const px = (slug, name, id) => ({ name, url: `https://www.pexels.com/photo/${slu
 
 export const PHOTOS = {
   /* Imagens geradas para o artigo (sem crédito de terceiros). As imagens internas ficam no body do post. */
+  'ricardo-halaouani-gestao-capilaridade-saude-digital': {
+    cover: {
+      src: '/images/blog/ricardo-cover.jpg',
+      alt: 'Dona de clínica e consultor fechando parceria na recepção da clínica',
+    },
+  },
+  'tiago-moreira-tecnologia-seguranca-saude-digital': {
+    cover: {
+      src: '/images/blog/tiago-cover.jpg',
+      alt: 'Engenheira, engenheiro e médica testando juntos uma plataforma de telemedicina',
+    },
+  },
   'alem-da-tecnologia-bastidores-construir-em-rede': {
     cover: {
       src: '/images/blog/rede-cover.jpg',
