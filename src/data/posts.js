@@ -7,6 +7,30 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'saude-hibrida-telemedicina-fortalece-consultorio',
+    title: 'Saúde híbrida: telemedicina que fortalece o consultório',
+    excerpt:
+      'Integrar telemedicina e consultório presencial organiza a jornada do paciente, reduz faltas e amplia o cuidado. Entenda o modelo de saúde híbrida.',
+    category: 'Gestão em Saúde',
+    date: '2026-12-09',
+    cover: { variant: 'orbit', tones: ['profundo', 'petroleo', 'oceano', 'ceu'], rotate: 30 },
+    body: [
+      { t: 'p', c: 'A telemedicina não substitui o consultório presencial — mas a falta dela já compromete a sustentabilidade das clínicas.' },
+      { t: 'p', c: 'Durante anos, a saúde digital foi vista por muitos gestores como uma ameaça à consulta física. Na prática, o que acontece hoje no Brasil mostra o oposto: quem tenta operar apenas de forma presencial enfrenta agendas ociosas, faltas de última hora e perda de vínculo após a consulta.' },
+      { t: 'h2', c: 'A resposta está na saúde híbrida bem estruturada' },
+      { t: 'p', c: 'Integrar o atendimento digital ao presencial não significa precarizar a relação médico-paciente. Organizar a jornada permite que cada canal cumpra o seu melhor papel:' },
+      { t: 'ul', items: [
+        'Triagem e acolhimento ágil: queixas iniciais, dúvidas de rotina e retornos simples ganham resolução rápida online, liberando a agenda presencial para exames físicos e casos de maior complexidade.',
+        'Continuidade sem barreiras geográficas: o paciente recebe orientações preventivas, é acompanhado em tratamentos crônicos e mantém contato com a clínica mesmo à distância — elevando a retenção e a adesão terapêutica.',
+        'Sustentabilidade sem partir do zero: com infraestrutura tecnológica auditada, corpo clínico de apoio e conformidade integral com o CFM e a LGPD, clínicas, redes e franquias ampliam a capacidade de atendimento sem perder sua marca nem sobrecarregar equipes locais.',
+      ] },
+      { t: 'img', src: '/images/blog/saude-hibrida-casa.jpg', alt: 'Senhor medindo a pressão em casa durante uma teleconsulta de acompanhamento pelo tablet' },
+      { t: 'h2', c: 'Um ecossistema híbrido, humano e rentável' },
+      { t: 'p', c: 'Quando o digital permite fluidez no atendimento e o presencial aprofunda o vínculo clínico, ganham os profissionais de saúde, as clínicas e a população, que recebe cuidado contínuo onde estiver.' },
+      { t: 'p', c: 'Se você lidera uma clínica, rede de franquias ou operação de saúde e busca integrar o cuidado digital com governança e identidade própria, conheça as soluções do Grupo Telemed Hub Saúde.' },
+    ],
+  },
+  {
     slug: 'ricardo-halaouani-gestao-capilaridade-saude-digital',
     title: 'Ricardo Halaouani: gestão e capilaridade na saúde digital',
     excerpt:

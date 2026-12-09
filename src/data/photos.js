@@ -5,6 +5,12 @@ const px = (slug, name, id) => ({ name, url: `https://www.pexels.com/photo/${slu
 
 export const PHOTOS = {
   /* Imagens geradas para o artigo (sem crédito de terceiros). As imagens internas ficam no body do post. */
+  'saude-hibrida-telemedicina-fortalece-consultorio': {
+    cover: {
+      src: '/images/blog/saude-hibrida-cover.jpg',
+      alt: 'Médica conversando com um paciente no consultório, com um notebook sobre a mesa',
+    },
+  },
   'ricardo-halaouani-gestao-capilaridade-saude-digital': {
     cover: {
       src: '/images/blog/ricardo-cover.jpg',
