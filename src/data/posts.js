@@ -14,7 +14,7 @@ const RAW_POSTS = [
     category: 'Soluções',
     date: '2026-12-11',
     cover: { variant: 'orbit', tones: ['agua', 'ceu', 'oceano', 'petroleo'], rotate: 0 },
-    image: { src: '/images/blog/white-label-modelo-cover.jpg', alt: 'Profissional de saúde ajudando uma mãe com o bebê no colo a usar o aplicativo no celular, na recepção' },
+    image: { src: '/images/blog/white-label-modelo-cover.jpg', alt: 'Executivo sorrindo de braços cruzados em um escritório moderno com plantas' },
     body: [
       { t: 'p', c: 'Ter sua própria operação de telessaúde não exige construir um hospital digital do zero. Exige escolher a governança certa.' },
       { t: 'p', c: 'Quem lidera instituições de saúde no Brasil já percebeu o limite dos modelos padronizados: oferecer atendimento remoto sem identidade própria transforma o cuidado em commodity e enfraquece o vínculo com o paciente.' },
