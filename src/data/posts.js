@@ -7,6 +7,32 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'modelo-white-label-telessaude-marca-propria',
+    title: 'Conheça o Modelo White Label',
+    excerpt:
+      'Entenda como o modelo White Label permite operar telessaúde com marca própria, corpo clínico 24/7, PBM e governança pronta desde o primeiro dia.',
+    category: 'Soluções',
+    date: '2026-12-11',
+    cover: { variant: 'orbit', tones: ['agua', 'ceu', 'oceano', 'petroleo'], rotate: 0 },
+    image: { src: '/images/blog/white-label-modelo-cover.jpg', alt: 'Profissional de saúde ajudando uma mãe com o bebê no colo a usar o aplicativo no celular, na recepção' },
+    body: [
+      { t: 'p', c: 'Ter sua própria operação de telessaúde não exige construir um hospital digital do zero. Exige escolher a governança certa.' },
+      { t: 'p', c: 'Quem lidera instituições de saúde no Brasil já percebeu o limite dos modelos padronizados: oferecer atendimento remoto sem identidade própria transforma o cuidado em commodity e enfraquece o vínculo com o paciente.' },
+      { t: 'p', c: 'Essa mudança de paradigma hoje impulsiona as parcerias B2B2C e consolida o modelo White Label como caminho de crescimento sustentável e próximo das pessoas.' },
+      { t: 'h2', c: 'A sua marca na frente. A nossa estrutura na retaguarda.' },
+      { t: 'p', c: 'Operar telessaúde com identidade própria é unir a boa reputação que você já construiu em sua região ou comunidade a uma infraestrutura clínica e tecnológica pronta para escalar:' },
+      { t: 'ul', items: [
+        'Identidade e vínculo preservados: o paciente acessa uma plataforma com a marca, as cores e a linguagem da instituição em que ele já confia, fortalecendo a proximidade e o cuidado contínuo.',
+        'Corpo clínico e jornada integrada: atendimento médico 24/7 com mais de 30 especialidades e possibilidade de integração ao Programa de Benefícios em Medicamentos (PBM), garantindo continuidade real do tratamento após a consulta.',
+        'Governança pronta e segura: protocolos alinhados às resoluções do CFM, conformidade sanitária da ANVISA e proteção rigorosa de dados sensíveis pela LGPD — blindando a boa imagem do parceiro desde o primeiro dia.',
+      ] },
+      { t: 'img', src: '/images/blog/white-label-modelo-meio.jpg', alt: 'Médicos e coordenadores com fones de ouvido atendendo em uma central de telemedicina' },
+      { t: 'h2', c: 'Pluralidade que democratiza o acesso' },
+      { t: 'p', c: 'Quando diferentes instituições em todo o país ganham autonomia para oferecer saúde digital com sua própria identidade, o cuidado se adapta às múltiplas realidades locais e chega mais perto de quem precisa.' },
+      { t: 'p', c: 'Se você lidera uma clínica, associação, operadora ou grupo empresarial e quer estruturar sua operação de telessaúde com marca própria e ética clínica, conheça o ecossistema do Grupo Telemed Hub Saúde.' },
+    ],
+  },
+  {
     slug: 'saude-hibrida-telemedicina-fortalece-consultorio',
     title: 'Saúde híbrida: telemedicina que fortalece o consultório',
     excerpt:
