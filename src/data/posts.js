@@ -7,6 +7,30 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'saude-digital-inclusiva-brasil-plural',
+    title: 'Além da tela: saúde digital inclusiva para um Brasil plural',
+    excerpt:
+      'Saúde digital inclusiva vai além da tela: acolhimento intergeracional, atendimento 24/7, plataformas leves e continuidade do cuidado para todo o Brasil.',
+    category: 'Gestão em Saúde',
+    date: '2026-12-14',
+    cover: { variant: 'trio', tones: ['gelo', 'agua', 'oceano', 'profundo'], rotate: 30 },
+    image: { src: '/images/blog/inclusiva-cover.jpg', alt: 'Neto ajudando a avó a usar o celular na cozinha de casa' },
+    body: [
+      { t: 'p', c: 'Tecnologia de ponta não garante acesso à saúde se a jornada ignorar quem tem internet instável ou pouca intimidade com telas.' },
+      { t: 'p', c: 'Projetar saúde digital apenas para usuários hiperconectados em grandes centros cria uma nova forma de exclusão. No Brasil real, o cuidado precisa atravessar gerações, rotinas de trabalho exigentes e realidades regionais muito distintas.' },
+      { t: 'p', c: 'Inovar com responsabilidade significa olhar para quem está além da tela:' },
+      { t: 'ul', items: [
+        'Acolhimento intergeracional: para pessoas idosas ou menos familiarizadas com aplicativos complexos, interfaces limpas, etapas intuitivas e suporte humano acessível são a diferença entre desistir do atendimento ou concluir a consulta com autonomia.',
+        'Flexibilidade para quem trabalha: trabalhadores de turnos noturnos, do campo, do comércio ou da indústria nem sempre conseguem uma consulta fora do horário comercial. O atendimento médico 24/7 adapta o cuidado à rotina real das pessoas — e não o contrário.',
+        'Leveza tecnológica para conexões limitadas: em regiões afastadas ou com sinal móvel instável, plataformas leves e fluxos diretos e intuitivos evitam travamentos e permitem que a orientação médica chegue onde o consultório físico está distante.',
+        'Continuidade além da chamada: teleconsulta seguida de acesso facilitado à medicação receitada via Programa de Benefícios em Medicamentos (PBM). O resultado dessa dobradinha é que a jornada de atenção à saúde deixa de ser uma ocasião isolada e vira cuidado cotidiano e efetivo na ponta.',
+      ] },
+      { t: 'img', src: '/images/blog/inclusiva-meio.jpg', alt: 'Trabalhador no intervalo do turno da noite fazendo uma teleconsulta pelo celular' },
+      { t: 'h2', c: 'Pluralidade não é detalhe técnico. É um compromisso ético.' },
+      { t: 'p', c: 'A arquitetura do Grupo Telemed Hub Saúde une estabilidade tecnológica, governança alinhada ao CFM e à LGPD e desenho centrado nas pessoas para apoiar clínicas, operadoras, associações e empresas a levarem saúde digital digna a todos os perfis de brasileiros.' },
+    ],
+  },
+  {
     slug: 'modelo-white-label-telessaude-marca-propria',
     title: 'Conheça o Modelo White Label',
     excerpt:
