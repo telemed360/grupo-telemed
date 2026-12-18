@@ -7,6 +7,29 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'telemedicina-24-7-bastidores-governanca-clinica',
+    title: 'Telemedicina 24/7: os bastidores da governança clínica',
+    excerpt:
+      'Veja por que a telemedicina 24/7 exige governança clínica rigorosa: validação de profissionais, protocolos regulatórios e proteção de dados pela LGPD.',
+    category: 'Regulação',
+    date: '2026-12-18',
+    cover: { variant: 'orbit', tones: ['abismo', 'profundo', 'petroleo', 'ceu'], rotate: 15 },
+    image: { src: '/images/blog/governanca-cover.jpg', alt: 'Coordenadora médica e responsável por compliance revisando protocolos em um escritório à noite' },
+    body: [
+      { t: 'p', c: 'Escalar consultas digitais 24/7 sem governança clínica rigorosa não amplia o acesso — multiplica o risco jurídico e assistencial.' },
+      { t: 'p', c: 'Ao contratar uma operação de telessaúde, a fluidez do aplicativo costuma ser a primeira a chamar a atenção. Mas quem responde pelo jurídico, pela proteção de dados ou pela gestão assistencial sabe que a verdadeira segurança do paciente — e da instituição — se constrói nos bastidores.' },
+      { t: 'p', c: 'Quando uma plataforma cresce sem lastro clínico e regulatório, as falhas aparecem exatamente onde elas custam mais caro:' },
+      { t: 'ul', items: [
+        'Quando falha a validação cadastral e a autonomia: um profissional com registro irregular. Outro pressionado a “segurar” atendimentos no digital para evitar encaminhamentos presenciais. Os dois comprometem o desfecho clínico e o resultado é imediato: risco direto à segurança do paciente, exposição perante o CFM e passivo solidário para a empresa contratante.',
+        'Quando falham os protocolos regulatórios: prescrições emitidas sem critérios claros de rastreabilidade ou prontuários incompletos deixam a instituição vulnerável em auditorias sanitárias e sindicâncias — transformando uma consulta simples em fragilidade documental.',
+        'Quando falha a arquitetura de dados (LGPD): misturar prontuário clínico com bases comerciais ou compartilhar dados identificáveis com gestores de RH e operadoras viola o sigilo médico e a LGPD. Governança real exige criptografia, controle estrito de acesso e indicadores populacionais rigorosamente anonimizados.',
+      ] },
+      { t: 'img', src: '/images/blog/governanca-meio.jpg', alt: 'Médica com fone de ouvido fazendo anotações durante uma teleconsulta noturna' },
+      { t: 'h2', c: 'Compliance não é um entrave operacional — é o que protege vidas e reputações' },
+      { t: 'p', c: 'Na arquitetura do Grupo Telemed Hub Saúde, tecnologia, corpo clínico e governança caminham juntos para que clínicas, farmácias, operadoras, corretores e empresas escalem o cuidado digital com ética médica, segurança jurídica e tranquilidade na ponta.' },
+    ],
+  },
+  {
     slug: 'saude-digital-inclusiva-brasil-plural',
     title: 'Além da tela: saúde digital inclusiva para um Brasil plural',
     excerpt:
