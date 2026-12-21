@@ -7,6 +7,38 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'responsabilidade-etica-boatos-diagnosticos-superficiais',
+    title: 'A responsabilidade ética das empresas de tecnologia diante de boatos e diagnósticos superficiais',
+    excerpt:
+      'Como a comunicação baseada em evidências e a educação do paciente fortalecem a credibilidade da saúde digital diante de fake news e autodiagnósticos.',
+    category: 'Institucional',
+    date: '2026-12-21',
+    cover: { variant: 'cross', tones: ['abismo', 'profundo', 'oceano', 'ceu'], rotate: 0 },
+    image: { src: '/images/blog/etica-cover.jpg', alt: 'Mulher preocupada lendo informações no celular à noite, sentada no sofá' },
+    body: [
+      { t: 'p', c: 'Como a comunicação baseada em evidências e a educação do paciente fortalecem a credibilidade de todo o setor de saúde digital.' },
+      { t: 'p', c: 'Hoje, qualquer pessoa encontra em segundos uma resposta para um sintoma. O problema é que nem toda resposta é confiável. Entre vídeos virais, correntes de mensagens e ferramentas que prometem “diagnósticos” rápidos, circulam muitas fake news e informações incompletas sobre saúde. Elas geram confusão, ansiedade e, em muitos casos, tratamentos inadequados.' },
+      { t: 'h2', c: 'Informação não substitui consulta' },
+      { t: 'p', c: 'Um diagnóstico exige histórico clínico, avaliação individualizada, análise de exames e o olhar de um profissional habilitado. Um resultado de busca ou um conteúdo genérico pode orientar, mas não conhece o paciente. Quando a informação superficial é tratada como conclusão, os riscos são reais: autodiagnóstico equivocado, automedicação, atraso na busca por atendimento e perda de confiança no setor de saúde como um todo.' },
+      { t: 'h2', c: 'Consulta médica é acompanhamento' },
+      { t: 'img', src: '/images/blog/etica-meio.jpg', alt: 'Médico explicando com calma a uma paciente durante a consulta' },
+      { t: 'p', c: 'Por isso, a consulta com um médico, presencial ou por telemedicina, é insubstituível. Ela vai além de um momento isolado: é o início de um cuidado responsável, com escuta, orientação clara, indicação correta de tratamento e acompanhamento ao longo do tempo. A telemedicina, quando bem estruturada e dentro das normas do CFM, da ANVISA e da LGPD, amplia o acesso a esse cuidado com agilidade, sem abrir mão da seriedade.' },
+      { t: 'h2', c: 'O compromisso do Grupo Telemed Hub Saúde' },
+      { t: 'p', c: 'No Grupo Telemed Hub Saúde, tratar a saúde com seriedade significa investir em pessoas. Por isso, o Grupo prioriza a contratação de profissionais qualificados e atenciosos, aptos a acompanhar o paciente de perto, esclarecer dúvidas e transmitir segurança em cada etapa do atendimento. Tecnologia facilita o acesso, mas é o profissional preparado que oferece o cuidado.' },
+      { t: 'p', c: 'A comunicação também faz parte dessa responsabilidade. O Grupo defende conteúdos baseados em evidências, transparência sobre o que a tecnologia pode e não pode fazer e educação do paciente, para que ele aprenda a reconhecer fontes confiáveis e desconfiar de promessas de cura rápida.' },
+      { t: 'h2', c: 'O que as pessoas podem fazer' },
+      { t: 'ul', items: [
+        'Buscar informação em fontes confiáveis, como órgãos oficiais, sociedades médicas e profissionais habilitados.',
+        'Verificar antes de compartilhar qualquer conteúdo sobre saúde.',
+        'Nunca se medicar ou interromper um tratamento sem orientação médica.',
+        'Procurar atendimento diante de sintomas persistentes, presencialmente ou por telemedicina, sempre com profissionais habilitados.',
+      ] },
+      { t: 'h2', c: 'Credibilidade se constrói em conjunto' },
+      { t: 'p', c: 'A confiança no setor de saúde digital é um patrimônio coletivo: cada conteúdo responsável a fortalece, e cada promessa irresponsável a enfraquece. Pacientes bem informados e acompanhados por bons profissionais tornam o setor mais forte e respeitado.' },
+      { t: 'p', c: 'O futuro da saúde digital depende de inovação, mas também de ética, seriedade e cuidado humanizado.' },
+    ],
+  },
+  {
     slug: 'telemedicina-24-7-bastidores-governanca-clinica',
     title: 'Telemedicina 24/7: os bastidores da governança clínica',
     excerpt:
