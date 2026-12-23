@@ -7,6 +7,32 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'saude-mental-fim-de-ano-afeto-cuidado',
+    title: 'Saúde mental no fim de ano: afeto que acolhe, cuidado que acompanha',
+    excerpt:
+      'O fim do ano pode intensificar tristeza e ansiedade. Entenda por que o afeto de quem amamos é vital e quando buscar acompanhamento profissional.',
+    category: 'Institucional',
+    date: '2026-12-23',
+    cover: { variant: 'spiral', tones: ['gelo', 'agua', 'oceano', 'profundo'], rotate: 0 },
+    image: { src: '/images/blog/saude-mental-cover.jpg', alt: 'Amiga com a mão no ombro de um amigo, ouvindo com atenção em uma varanda ao entardecer' },
+    body: [
+      { t: 'p', c: 'O fim do ano costuma amplificar o sofrimento emocional. Nesse momento, o acolhimento de quem amamos é vital, mas não substitui o cuidado profissional.' },
+      { t: 'p', c: 'Amigos e familiares são parte essencial da vida de qualquer pessoa. São eles que dão rotina, sensação de pertencimento e a certeza de que não estamos sozinhos. Esse apoio importa o ano inteiro, mas ganha ainda mais peso no fim do ano.' },
+      { t: 'h2', c: 'Datas que despertam reflexão' },
+      { t: 'p', c: 'Dezembro traz balanços, lembranças, saudades e cobranças. Para muita gente, é um período de olhar para dentro e rever o que viveu, e esse movimento pode intensificar a tristeza e a ansiedade, principalmente em quem já enfrenta quadros depressivos.' },
+      { t: 'h2', c: 'Quando a solidão pesa mais' },
+      { t: 'p', c: 'Há quem mora longe de parentes e amigos, quem tenha perdido alguém querido ou quem, por outras circunstâncias, passe as festas sozinho. Nesses casos, a sensação de isolamento tende a aumentar justamente quando o mundo parece celebrar em grupo. Por isso, a atenção é fundamental: uma mensagem, uma ligação ou um convite simples pode fazer toda a diferença. Escutar sem julgar e perguntar com cuidado como a pessoa realmente está são gestos que acolhem.' },
+      { t: 'h2', c: 'Afeto e acompanhamento caminham juntos' },
+      { t: 'img', src: '/images/blog/saude-mental-meio.jpg', alt: 'Jovem em seu quarto durante uma sessão online com um profissional de saúde mental' },
+      { t: 'p', c: 'O carinho de quem está por perto é essencial, mas não substitui o acompanhamento de profissionais de saúde mental. Quando a tristeza é persistente, ou há perda de interesse pelo dia a dia, alterações de sono e apetite ou sensação de desesperança, é hora de buscar ajuda profissional, presencialmente ou por telemedicina.' },
+      { t: 'quote', c: 'Se houver pensamentos de se machucar, procure ajuda imediatamente: o CVV atende pelo 188, 24 horas, gratuitamente.' },
+      { t: 'h2', c: 'O compromisso do Grupo Telemed Hub Saúde' },
+      { t: 'p', c: 'O Grupo Telemed Hub Saúde sabe a importância de um atendimento humanizado, e esse é o grande ponto em que a empresa aposta. Por isso, valoriza profissionais qualificados e atenciosos, capazes de escutar, acolher e acompanhar cada paciente de perto. O Grupo também preza por relações que ajudem a construir uma reputação sólida de cuidado com a saúde psicológica das pessoas, porque a tecnologia só cumpre seu papel quando coloca o ser humano no centro.' },
+      { t: 'h2', c: 'Ninguém precisa passar por isso sozinho' },
+      { t: 'p', c: 'Neste fim de ano, que a atenção a quem está por perto, e a quem está longe, se some ao cuidado de profissionais preparados. Pedir ajuda é um ato de coragem, e acolher quem precisa é um gesto de afeto que vale o ano inteiro.' },
+    ],
+  },
+  {
     slug: 'responsabilidade-etica-boatos-diagnosticos-superficiais',
     title: 'A responsabilidade ética das empresas de tecnologia diante de boatos e diagnósticos superficiais',
     excerpt:
