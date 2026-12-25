@@ -7,6 +7,31 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'entre-telas-e-encontros-sentido-humano-saude-digital',
+    title: 'Entre telas e encontros: o sentido humano da saúde digital',
+    excerpt:
+      'No Natal, uma reflexão sobre o papel da tecnologia na saúde: encurtar distâncias para que o cuidado chegue inteiro, com escuta e vínculo humano.',
+    category: 'Institucional',
+    date: '2026-12-25',
+    cover: { variant: 'rosette', tones: ['abismo', 'profundo', 'petroleo', 'agua'], rotate: 0 },
+    image: { src: '/images/blog/natal-cover.jpg', alt: 'Família reunida em volta de uma mesa de ceia de Natal em uma varanda iluminada' },
+    body: [
+      { t: 'p', c: 'Nunca estivemos tão conectados por telas — e nunca foi tão urgente lembrar que nenhuma tecnologia substitui o vínculo humano.' },
+      { t: 'p', c: 'Datas como o Natal costumam desacelerar o ritmo das agendas e nos devolver ao que é essencial: o encontro, a escuta e o cuidado genuíno com quem caminha ao nosso lado.' },
+      { t: 'p', c: 'Na saúde, esse paradoxo ganha um significado ainda mais profundo.' },
+      { t: 'p', c: 'Avançamos em plataformas rápidas, inteligência de dados e atendimento digital a qualquer hora. Mas a verdadeira inovação nunca esteve no código ou na velocidade da conexão. Ela está na capacidade de encurtar distâncias para que o cuidado chegue inteiro a quem precisa.' },
+      { t: 'p', c: 'Quando a tecnologia cumpre bem o seu papel na saúde, ela não afasta:' },
+      { t: 'ul', items: [
+        'Aproxima quem cuida de quem precisa de acolhimento: uma consulta na madrugada ou em uma cidade distante só faz sentido quando há um médico atento, ético e disponível para ouvir com calma.',
+        'Devolve tempo para o vínculo humano: processos bem estruturados reduzem a burocracia para que profissionais de saúde, gestores e instituições foquem no que realmente importa: pessoas cuidando de pessoas.',
+        'Sustenta a continuidade do cuidado: do diagnóstico à orientação preventiva, o digital funciona como ponte segura, respeitando a dignidade, a privacidade e a realidade de cada família.',
+      ] },
+      { t: 'img', src: '/images/blog/natal-meio.jpg', alt: 'Médica de plantão na noite de Natal sorrindo durante uma teleconsulta, com uma pequena árvore de Natal na mesa' },
+      { t: 'h2', c: 'Que este Natal inspire relações mais humanas, dentro e fora das telas' },
+      { t: 'p', c: 'Com gratidão a Deus pelo dom da vida e pela oportunidade de cuidar do próximo, todo o ecossistema do Grupo Telemed Hub Saúde deseja um Natal de saúde, paz e presença verdadeira aos nossos parceiros, profissionais de saúde, clientes e às famílias de todo o Brasil.' },
+    ],
+  },
+  {
     slug: 'saude-mental-fim-de-ano-afeto-cuidado',
     title: 'Saúde mental no fim de ano: afeto que acolhe, cuidado que acompanha',
     excerpt:
