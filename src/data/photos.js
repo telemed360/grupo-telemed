@@ -29,12 +29,6 @@ export const PHOTOS = {
       alt: 'Profissionais reunidos em uma mentoria coletiva em um espaço de inovação com paredes de tijolo',
     },
   },
-  'mila-genari-maturidade-escala-expansao-saude-digital': {
-    cover: {
-      src: '/images/blog/mila-cover.jpg',
-      alt: 'Executiva conduzindo uma reunião de planejamento estratégico com parceiros',
-    },
-  },
   'valter-ricardo-machado-governanca-rigor-saude-digital': {
     cover: {
       src: '/images/blog/valter-cover.jpg',

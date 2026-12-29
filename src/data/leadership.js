@@ -28,15 +28,6 @@ export const LEADERSHIP = [
     bio: 'Com 33 anos de trajetória na Polícia Federal, formação em Direito e MBA pela FGV, Valter Ricardo Nogueira Machado, Vice-Presidente de Operações do Grupo Telemed Hub Saúde, transforma rigor jurídico e governança em cuidado real e sem burocracia na ponta. Liderando a conformidade regulatória (NR-1), o diálogo estratégico com RHs e corretores e a integração entre Telemedicina 24h e PBM, assegura que cada compromisso da healthtech chegue com agilidade, transparência e dignidade às famílias brasileiras.',
   },
   {
-    name: 'Mila Genari',
-    role: 'Diretora de Estratégias & Expansão',
-    tag: 'Sócia',
-    photo: '/images/diretoria/mila-genari.jpg',
-    pos: '50% 15%',
-    quote: 'Inovar no cuidado exige visão de futuro, mas escalar exige experiência na estrada.',
-    bio: 'Com 15 anos de trajetória na saúde e na telemedicina, Mila Genari, Diretora de Estratégias & Expansão do Grupo Telemed Hub Saúde, lidera o desenvolvimento de novos negócios e a consolidação de ecossistemas sustentáveis pelo Brasil. Unindo profundo conhecimento dos bastidores do setor à capacidade de execução precisa, estrutura parcerias estratégicas e modelos personalizados com rigor regulatório e previsibilidade — garantindo que a inovação da healthtech se traduza em crescimento sólido e cuidado real na ponta.',
-  },
-  {
     name: 'Tiago Moreira',
     role: 'Diretor e Vice-Presidente de Tecnologia & Inovação',
     tag: 'Sócio Cofundador',
