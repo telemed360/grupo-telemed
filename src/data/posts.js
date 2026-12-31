@@ -7,6 +7,31 @@ export const POST_CATEGORIES = ['Institucional', 'Regulação', 'Governança de 
 
 const RAW_POSTS = [
   {
+    slug: 'pontes-bem-comum-parcerias-acesso-saude',
+    title: 'Pontes para o bem comum: parcerias que ampliam o acesso à saúde',
+    excerpt:
+      'Parcerias entre associações, empresas e clínicas ampliam o acesso à saúde no Brasil. Veja como tecnologia e governança constroem pontes para o bem comum.',
+    category: 'Institucional',
+    date: '2026-12-30',
+    cover: { variant: 'trio', tones: ['profundo', 'petroleo', 'oceano', 'ceu'], rotate: 0 },
+    image: { src: '/images/blog/pontes-cover.jpg', alt: 'Moradores de diferentes idades reunidos em roda ouvindo uma profissional de saúde em um salão comunitário' },
+    body: [
+      { t: 'p', c: 'Inovação em saúde só faz sentido quando deixa de ser um recurso de poucos e vira ponte de acesso para comunidades inteiras.' },
+      { t: 'p', c: 'Nos últimos dias do ano, é natural olhar para trás e medir resultados. Mas, para quem atua com saúde, a pergunta mais importante para o ciclo que começa é outra: quantos caminhos criamos juntos?' },
+      { t: 'p', c: 'Ampliar o acesso à saúde em um país continental como o Brasil exige mais do que iniciativas isoladas. A democratização do acesso à vida saudável se constrói na soma entre responsabilidade pública, ética na iniciativa privada e instituições próximas das pessoas.' },
+      { t: 'p', c: 'Quando tecnologia, governança e articulação comunitária caminham lado a lado, o impacto positivo se multiplica:' },
+      { t: 'ul', items: [
+        'Associações, sindicatos e entidades de classe ganham escala: ao estruturar operações próprias de telessaúde com suporte clínico 24/7, organizações representativas levam cuidado contínuo e digno aos seus associados e familiares, onde quer que estejam.',
+        'Empresas e parceiros locais encurtam distâncias: clínicas regionais, operadoras e empregadores passam a oferecer atendimento médico qualificado, acesso facilitado a medicamentos e continuidade nos cuidados sem depender de grandes deslocamentos urbanos.',
+        'A tecnologia cumpre sua função social: com rigor ético, respeito às resoluções do CFM e proteção integral dos dados pela LGPD, a infraestrutura digital deixa de ser uma barreira técnica e passa a democratizar o bem-estar.',
+      ] },
+      { t: 'img', src: '/images/blog/pontes-meio.jpg', alt: 'Médica, representante comunitário e profissional de saúde conversando em frente a uma unidade de saúde de bairro' },
+      { t: 'h2', c: 'Construir pontes é escolher como queremos crescer' },
+      { t: 'p', c: 'Ao encerrar este ano e abrir caminho para 2027, o Grupo Telemed Hub Saúde reafirma o compromisso de seguir ao lado de clínicas, farmácias, operadoras, corretores, empresas, associações e lideranças que acreditam em um ecossistema de saúde mais colaborativo, humano e acessível para todo o Brasil.' },
+      { t: 'p', c: 'Que o novo ano traga parcerias sólidas e ainda mais cuidado compartilhado.' },
+    ],
+  },
+  {
     slug: 'entre-telas-e-encontros-sentido-humano-saude-digital',
     title: 'Entre telas e encontros: o sentido humano da saúde digital',
     excerpt:
